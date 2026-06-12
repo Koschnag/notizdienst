@@ -1,0 +1,13 @@
+{
+  "Id": "premise-ein-nutzer",
+  "Payload": {
+    "Case": "PremiseNode",
+    "Fields": {
+      "Item": {
+        "Statement": "Ein einzelner Nutzer, lokaler Betrieb — keine Authentifizierung",
+        "Rationale": "Persönliches Werkzeug; Auth wäre Komplexität ohne Nutzen"
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

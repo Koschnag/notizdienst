@@ -1,0 +1,17 @@
+{
+  "Id": "term-notiz",
+  "Payload": {
+    "Case": "TermNode",
+    "Fields": {
+      "Item": {
+        "Name": "Notiz",
+        "Definition": "Kurzer Text mit Titel und beliebig vielen Tags — die zentrale Einheit des Dienstes",
+        "Synonyms": [
+          "Note"
+        ],
+        "Relations": []
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

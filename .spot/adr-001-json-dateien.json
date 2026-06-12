@@ -1,0 +1,16 @@
+{
+  "Id": "adr-001-json-dateien",
+  "Payload": {
+    "Case": "DecisionNode",
+    "Fields": {
+      "Item": {
+        "Title": "Notizen als JSON-Dateien, keine Datenbank",
+        "Context": "Mini-Dienst für einen Nutzer; Daten müssen git-diffbar und ohne Server lesbar sein",
+        "Choice": "Eine JSON-Datei pro Notiz in einem Datenverzeichnis",
+        "Consequences": "Kein Query-Layer; Suche lädt alle Dateien — bei Mini-Umfang akzeptabel",
+        "Supersedes": null
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

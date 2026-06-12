@@ -1,0 +1,25 @@
+{
+  "Id": "spec-notiz-suchen",
+  "Payload": {
+    "Case": "SpecNode",
+    "Fields": {
+      "Item": {
+        "Title": "Notizen über Tags suchen",
+        "Intent": "Tags sind der Suchweg — eine Suche liefert alle passenden Notizen",
+        "Criteria": [
+          {
+            "Given": "drei Notizen, zwei davon mit Tag einkauf",
+            "When": "GET /notes?tag=einkauf aufgerufen wird",
+            "Then": "werden genau diese zwei Notizen geliefert"
+          },
+          {
+            "Given": "ein Tag, das keine Notiz trägt",
+            "When": "GET /notes?tag=x aufgerufen wird",
+            "Then": "wird eine leere Liste geliefert, kein Fehler"
+          }
+        ]
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

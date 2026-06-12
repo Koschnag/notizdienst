@@ -1,0 +1,13 @@
+{
+  "Id": "comp-notiz-core",
+  "Payload": {
+    "Case": "ComponentNode",
+    "Fields": {
+      "Item": {
+        "Name": "Notiz.Core",
+        "DependsOn": []
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

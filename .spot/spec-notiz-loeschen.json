@@ -1,0 +1,25 @@
+{
+  "Id": "spec-notiz-loeschen",
+  "Payload": {
+    "Case": "SpecNode",
+    "Fields": {
+      "Item": {
+        "Title": "Notiz löschen mit Archiv",
+        "Intent": "Löschen ist zweistufig — erst Archiv, dann endgültig",
+        "Criteria": [
+          {
+            "Given": "eine bestehende Notiz",
+            "When": "DELETE /notes/{id} aufgerufen wird",
+            "Then": "verschwindet sie aus der Liste und liegt im Archiv"
+          },
+          {
+            "Given": "eine archivierte Notiz",
+            "When": "DELETE /notes/{id} erneut aufgerufen wird",
+            "Then": "ist sie endgültig entfernt"
+          }
+        ]
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

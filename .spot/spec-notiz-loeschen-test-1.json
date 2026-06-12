@@ -1,0 +1,14 @@
+{
+  "Id": "spec-notiz-loeschen-test-1",
+  "Payload": {
+    "Case": "TestNode",
+    "Fields": {
+      "Item": {
+        "SpecRef": "spec-notiz-loeschen",
+        "Name": "Notiz l\u00F6schen mit Archiv \u2014 when DELETE /notes/{id} aufgerufen wird then verschwindet sie aus der Liste und liegt im Archiv",
+        "Derived": true
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

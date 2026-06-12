@@ -1,0 +1,24 @@
+{
+  "Id": "term-tag",
+  "Payload": {
+    "Case": "TermNode",
+    "Fields": {
+      "Item": {
+        "Name": "Tag",
+        "Definition": "Frei vergebenes Schlagwort zur Kategorisierung und Suche von Notizen",
+        "Synonyms": [
+          "Schlagwort"
+        ],
+        "Relations": [
+          {
+            "Case": "RelatesTo",
+            "Fields": {
+              "Item": "term-notiz"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

@@ -1,0 +1,14 @@
+{
+  "Id": "spec-notiz-suchen-test-1",
+  "Payload": {
+    "Case": "TestNode",
+    "Fields": {
+      "Item": {
+        "SpecRef": "spec-notiz-suchen",
+        "Name": "Notizen \u00FCber Tags suchen \u2014 when GET /notes?tag=einkauf aufgerufen wird then werden genau diese zwei Notizen geliefert",
+        "Derived": true
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

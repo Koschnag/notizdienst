@@ -1,0 +1,14 @@
+{
+  "Id": "spec-notiz-anlegen-test-2",
+  "Payload": {
+    "Case": "TestNode",
+    "Fields": {
+      "Item": {
+        "SpecRef": "spec-notiz-anlegen",
+        "Name": "Notiz anlegen \u2014 when POST /notes aufgerufen wird then wird 400 mit Fehlermeldung geantwortet und nichts gespeichert",
+        "Derived": true
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

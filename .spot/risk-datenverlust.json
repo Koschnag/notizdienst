@@ -1,0 +1,15 @@
+{
+  "Id": "risk-datenverlust",
+  "Payload": {
+    "Case": "RiskNode",
+    "Fields": {
+      "Item": {
+        "Statement": "Absturz während des Schreibens zerstört eine Notiz-Datei",
+        "Likelihood": "Medium",
+        "Impact": "Critical",
+        "Mitigation": "Atomares Schreiben implementiert: erst Temp-Datei, dann File.Move — siehe Notiz.Core Store.write"
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

@@ -1,0 +1,13 @@
+{
+  "Id": "premise-fsharp",
+  "Payload": {
+    "Case": "PremiseNode",
+    "Fields": {
+      "Item": {
+        "Statement": "F#/.NET 9 — kein Python",
+        "Rationale": "Ein Stack, Typsicherheit durchgängig; Vorgabe des Projekts"
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

@@ -1,0 +1,25 @@
+{
+  "Id": "spec-notiz-anlegen",
+  "Payload": {
+    "Case": "SpecNode",
+    "Fields": {
+      "Item": {
+        "Title": "Notiz anlegen",
+        "Intent": "Notizen mit Titel, Text und Tags entstehen über die API",
+        "Criteria": [
+          {
+            "Given": "ein gültiger Titel und Text mit zwei Tags",
+            "When": "POST /notes aufgerufen wird",
+            "Then": "wird die Notiz gespeichert und mit Id zurückgegeben"
+          },
+          {
+            "Given": "ein leerer Titel",
+            "When": "POST /notes aufgerufen wird",
+            "Then": "wird 400 mit Fehlermeldung geantwortet und nichts gespeichert"
+          }
+        ]
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

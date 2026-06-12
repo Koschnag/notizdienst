@@ -1,0 +1,22 @@
+{
+  "Id": "term-archiv",
+  "Payload": {
+    "Case": "TermNode",
+    "Fields": {
+      "Item": {
+        "Name": "Archiv",
+        "Definition": "Zwischenablage für gelöschte Notizen vor dem endgültigen Entfernen",
+        "Synonyms": [],
+        "Relations": [
+          {
+            "Case": "RelatesTo",
+            "Fields": {
+              "Item": "term-notiz"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}

@@ -1,0 +1,14 @@
+{
+  "Id": "spec-notiz-anlegen-test-1",
+  "Payload": {
+    "Case": "TestNode",
+    "Fields": {
+      "Item": {
+        "SpecRef": "spec-notiz-anlegen",
+        "Name": "Notiz anlegen \u2014 when POST /notes aufgerufen wird then wird die Notiz gespeichert und mit Id zur\u00FCckgegeben",
+        "Derived": true
+      }
+    }
+  },
+  "Convergence": "Aligned"
+}
